@@ -1,3 +1,13 @@
+## IMPORTANT!
+
+> As of November 28, 2026, I announce the suspension of further development of the LibreWolf, Mullvad Browser, and Tor Browser porting projects to Windows 8 and Windows 8.1. The decision stems from several reasons, but one of the most important is the development of other (better) solutions that allow running newer software on older Windows systems, such as VxKex NEXT or Second System. Therefore, I encourage you to familiarise yourself with these projects or possibly support them:
+>
+> VxKex NEXT [FREE]: https://github.com/YuZhouRen86/VxKex-NEXT 
+>
+> Second System [PAID]: https://www.patreon.com/cw/win32
+> 
+> Thank you all for your interest so far :D
+
 <img width="128" height="128" alt="librewolf" src="https://github.com/user-attachments/assets/407f38a9-8d71-4ad5-88b5-d781cf8b7f3b" />
 
 # LibreWolf for Windows 8+
